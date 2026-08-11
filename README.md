@@ -2,6 +2,10 @@
 # 👨‍💻 Diyorbek Abdukarimov — Frontend Developer
 
 > Modern, responsive and interactive web experiences built with clean code and attention to detail. 🚀
+>
+> ## 🌐 Live Demo
+
+🔗 **[View Live Website](https://portfoliobydiyor01.netlify.app/)**
 
 ## 🌐 About Me
 
