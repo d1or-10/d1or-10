@@ -94,7 +94,7 @@ My personal portfolio website where I showcase my skills, projects and experienc
 ### ⚡ "Build. Learn. Improve. Repeat."
 
 Thanks for visiting my profile! ⭐
-## Hi there 👋
+
 
 <!--
 **d1or-10/d1or-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
